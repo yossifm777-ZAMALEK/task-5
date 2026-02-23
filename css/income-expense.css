@@ -1,0 +1,83 @@
+.bar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.bar > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  height: 200px;
+  width: 60px;
+  position: relative;
+}
+
+.income-bar,
+.expense-bar {
+  width: 100%;
+  border-radius: 10px;
+  position: absolute;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+}
+
+.income-bar {
+  background: #F0FDF4;
+  border: 1px solid #BBF7D0;
+  z-index: 1;
+}
+
+.expense-bar {
+  background: #FEF2F2;
+  border: 1px solid #FECACA;
+}
+
+.income-icon,
+.expense-icon {
+  font-size: 18px;
+  position: absolute;
+}
+
+.income-icon {
+  color: #16A34A;
+  top: -10px;
+}
+
+.expense-icon {
+  color: #DC2626;
+  bottom: -10px;
+}
+
+.income-dot {
+  color: #16A34A;
+}
+
+.expense-dot {
+  color: #DC2626;
+}
+
+.w {
+  font-size: 13px;
+  color: var(--muted);
+  text-align: center;
+}
+
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.legend-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
